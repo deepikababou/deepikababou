@@ -7,9 +7,10 @@
 🎓 B.Tech Student | Aspiring Developer
 
 ### About Me
-- 🌱 Currently learning Python, Java and Web Development.
-- 💻 Interested in Software Development.
-- 🚀 Building projects and improving my coding skills.
+-  Currently learning Python, Java and Web Development.
+-  Interested in Software Development.
+-  Building projects and improving my coding skills.
+-  gaining more knowledge about latest news
 
 ### 💻 Tech Stack & Skills
 
@@ -31,6 +32,8 @@
 - GitHub
 - VS Code
 - Jupyter Notebook
-
+- Figma
+- Canva
+  
 ### Connect With Me
 - LinkedIn: https://www.linkedin.com/in/deepika-b-2b42b7418
