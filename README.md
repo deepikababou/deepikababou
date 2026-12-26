@@ -11,12 +11,17 @@
 - 💻 Interested in Software Development.
 - 🚀 Building projects and improving my coding skills.
 
-### Skills
-![Python](https://img.shields.io/badge/Python-blue?logo=python)
-![Java](https://img.shields.io/badge/Java-orange?logo=java)
-![HTML](https://img.shields.io/badge/HTML-orange?logo=html5)
-![CSS](https://img.shields.io/badge/CSS-blue?logo=css3)
-![JavaScript](https://img.shields.io/badge/JavaScript-yellow?logo=javascript)
+### 💻 Tech Stack & Skills
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,html,css,js" />
+</p>
+
+### 🛠️ Tools I Use
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vscode,github,git,jupyter" />
+</p>
 
 ### My Projects
 - Personal Expense Tracker
